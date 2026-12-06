@@ -65,8 +65,8 @@ Click on the links in the table below to access or download the respective PDF f
 | **Week 04** | [Week 4: Formal & Informal Technical Reports](week%2004/Theory_Lecture4.pdf) | [Lab 4: DOCUMENT LAYOUT CUSTOMIZATION, PAGE GEOMETRY, & CODEBLOCK CONFIGURATIONS](week%2004/Practical_Lab4.pdf) |
 | **Week 05** | [Week 5: Business Correspondence](week%2005/Theory_Lecture5.pdf) | [LAB MANUAL 5: VISUAL ASSET DEPLOYMENT, NATIVE SUBCAPTION MANAGEMENT, & COMPLIANCE TEXT LAYOUTS](week%2005/Practical_Lab5.pdf) |
 | **Week 06** | [Week 6: Business Correspondence](week%2006/Theory_Lecture6.pdf) | [LAB MANUAL 6: TYPESETTING ALGORITHMIC LOGIC, SUB-NETWORK LEDGERS, & RUNTIME TENSE VERIFICATION](week%2006/Practical_Lab6.pdf) |
-| **Midterm-First-Attempt** | [First_Mid_Term_With_Answers](First_Mid_Term/First_MidTerm_With_Answers.pdf) | [First_Mid_Term_Practical](First_Mid_Term_Practical/First_MidTerm_Practical_With_Answers.pdf) |
-| **Midterm-Second-Attempt** | [Second_Mid_Term_With_Answers](Seconf_Mid_Term/Second_MidTerm_With_Answers.pdf) | [Second_Mid_Term_Practical](Second_Mid_Term_Practical/Second_MidTerm_Practical_With_Answers.pdf) |
+| **Midterm-First-Attempt** | [First_Mid_Term_Theoretical](First_Mid_Term/First_MidTerm_With_Answers.pdf) | [First_Mid_Term_Practical](First_Mid_Term_Practical/First_MidTerm_Practical_With_Answers.pdf) |
+| **Midterm-Second-Attempt** | [Second_Mid_Term_Theoretical](Seconf_Mid_Term/Second_MidTerm_With_Answers_Theoretical.pdf) | [Second_Mid_Term_Practical](Second_Mid_Term_Practical/Second_MidTerm_Practical.pdf) |
 | **Week 08** | [Week 8: Professional Presentations and Oral Defense Mastery](week%2008/Theory_Lecture8.pdf) | [Week 8 (Lab 7 Continued): Expert Lectures](week%2008/Practical_Lab8.pdf) |
 | **Week 09** | [Week 9: Professional Presentations](week%2009/Theory_Lecture9.pdf) | [Week 9 (Lab 8): Writing & Audio-Visual Lessons](week%2009/Practical_Lab9.pdf) |
 | **Week 10** | [Week 10: Resumes and Academic CVs for IT Professionals](week%2010/Theory_Lecture10.pdf) | [Week 10 (Lab 9): Guided Workshop](week%2010/Practical_Lab10.pdf) |
